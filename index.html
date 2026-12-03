@@ -180,49 +180,61 @@
                         </a>
                     </div>
                 </div>
-                <aside class="form-panel" id="request-service" aria-labelledby="form-title">
-                    <span class="eyebrow">Free estimates on every service</span>
-                    <h2 id="form-title">Request Service</h2>
-                    <p>Tell us what you need and how to reach you. We'll get in touch to discuss your HVAC project.</p>
-                    <!-- Formspree and reCAPTCHA settings are centralized in script.js. -->
-                    <form class="service-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                        <input type="hidden" name="source_page" value="index.html">
-                        <div class="form-grid">
-                            <div class="form-field">
-                                <label for="full-name">Full name *</label>
-                                <input type="text" id="full-name" name="name" autocomplete="name" placeholder="Your name" required>
-                            </div>
-                            <div class="form-field">
-                                <label for="phone">Phone number *</label>
-                                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(000) 000-0000" required>
-                            </div>
-                            <fieldset class="full-field">
-                                <legend>Service needed * (select all that apply)</legend>
-                                <div class="checkbox-grid">
-                                    <label><input type="checkbox" name="service" value="AC Installation &amp; Repair"> AC Installation &amp; Repair</label>
-                                    <label><input type="checkbox" name="service" value="Furnace Installation &amp; Repair"> Furnace Installation &amp; Repair</label>
-                                    <label><input type="checkbox" name="service" value="Heat Pumps"> Heat Pumps</label>
-                                    <label><input type="checkbox" name="service" value="Ductless Mini-Splits"> Ductless Mini-Splits</label>
-                                    <label><input type="checkbox" name="service" value="Other / Not sure"> Other / Not sure</label>
+                <div class="form-panel-section">
+
+                    <aside class="form-panel" id="request-service" aria-labelledby="form-title">
+                        <span class="eyebrow">Free estimates on every service</span>
+                        <h2 id="form-title">Request Service</h2>
+                        <p>Tell us what you need and how to reach you. We'll get in touch to discuss your HVAC project.</p>
+                        <!-- Formspree and reCAPTCHA settings are centralized in script.js. -->
+                        <form class="service-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                            <input type="hidden" name="source_page" value="index.html">
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="full-name">Full name *</label>
+                                    <input type="text" id="full-name" name="name" autocomplete="name" placeholder="Your name" required>
                                 </div>
-                            </fieldset>
-                            <div class="form-field full-field">
-                                <label for="project">Project description *</label>
-                                <textarea id="project" name="message" placeholder="Tell us about your property, city, equipment or issue." required></textarea>
+                                <div class="form-field">
+                                    <label for="phone">Phone number *</label>
+                                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(000) 000-0000" required>
+                                </div>
+                                <fieldset class="full-field">
+                                    <legend>Service needed * (select all that apply)</legend>
+                                    <div class="checkbox-grid">
+                                        <label><input type="checkbox" name="service" value="AC Installation &amp; Repair"> AC Installation &amp; Repair</label>
+                                        <label><input type="checkbox" name="service" value="Furnace Installation &amp; Repair"> Furnace Installation &amp; Repair</label>
+                                        <label><input type="checkbox" name="service" value="Heat Pumps"> Heat Pumps</label>
+                                        <label><input type="checkbox" name="service" value="Ductless Mini-Splits"> Ductless Mini-Splits</label>
+                                        <label><input type="checkbox" name="service" value="Other / Not sure"> Other / Not sure</label>
+                                    </div>
+                                </fieldset>
+                                <div class="form-field full-field">
+                                    <label for="project">Project description *</label>
+                                    <textarea id="project" name="message" placeholder="Tell us about your property, city, equipment or issue." required></textarea>
+                                </div>
+                                <div class="full-field">
+                                    <div class="captcha-placeholder">reCAPTCHA security check — pending configuration.</div>
+                                    <div class="captcha-widget"></div>
+                                </div>
+                                <div hidden><label>Leave blank <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+                                <button class="button full-field" type="submit">Request My Free Estimate</button>
+                                <p class="form-status full-field" role="status" aria-live="polite"></p>
+                                <p class="form-note full-field">By submitting, you agree that BYRNE Heating & Air may contact you about this service request.</p>
                             </div>
-                            <div class="full-field">
-                                <div class="captcha-placeholder">reCAPTCHA security check — pending configuration.</div>
-                                <div class="captcha-widget"></div>
-                            </div>
-                            <div hidden><label>Leave blank <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-                            <button class="button full-field" type="submit">Request My Free Estimate</button>
-                            <p class="form-status full-field" role="status" aria-live="polite"></p>
-                            <p class="form-note full-field">By submitting, you agree that BYRNE Heating & Air may contact you about this service request.</p>
-                        </div>
-                    </form>
-                    <noscript><p>Please enable JavaScript or call <a href="tel:+19728009993">(972) 800-9993</a> to request service.</p></noscript>
-                </aside>
+                        </form>
+                        <noscript><p>Please enable JavaScript or call <a href="tel:+19728009993">(972) 800-9993</a> to request service.</p></noscript>
+                    </aside>
+                    <div class="hero-van"><img src="assets/hero_van.webp" alt="BYRNE Heating & Air service van" width="580" height="246" fetchpriority="high"></div>
+                    <div class="wrap review-block">
+                        <div><span class="eyebrow">Customer feedback</span><h2>See what customers are saying.</h2><p>Visit our Google Business Profile to read customer reviews.</p></div>
+                        <a href="#" data-external="reviews" class="button button-outline">Read Google Reviews &rarr;</a>
+                    </div>
+                    
+                </div>
+                
+                
             </div>
+            
         </section>
 
         <!-- RESIDENTIAL AND COMMERCIAL -->
@@ -273,6 +285,51 @@
                 </div>
                 
             </div>
+        </section>
+
+        <section class="section">
+            <aside class="form-panel-second" id="request-service" aria-labelledby="form-title">
+                    <span class="eyebrow">Free estimates on every service</span>
+                    <h2 id="form-title">Request Service</h2>
+                    <p>Tell us what you need and how to reach you. We'll get in touch to discuss your HVAC project.</p>
+                    <!-- Formspree and reCAPTCHA settings are centralized in script.js. -->
+                    <form class="service-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <input type="hidden" name="source_page" value="index.html">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="full-name">Full name *</label>
+                                <input type="text" id="full-name" name="name" autocomplete="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Phone number *</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(000) 000-0000" required>
+                            </div>
+                            <fieldset class="full-field">
+                                <legend>Service needed * (select all that apply)</legend>
+                                <div class="checkbox-grid">
+                                    <label><input type="checkbox" name="service" value="AC Installation &amp; Repair"> AC Installation &amp; Repair</label>
+                                    <label><input type="checkbox" name="service" value="Furnace Installation &amp; Repair"> Furnace Installation &amp; Repair</label>
+                                    <label><input type="checkbox" name="service" value="Heat Pumps"> Heat Pumps</label>
+                                    <label><input type="checkbox" name="service" value="Ductless Mini-Splits"> Ductless Mini-Splits</label>
+                                    <label><input type="checkbox" name="service" value="Other / Not sure"> Other / Not sure</label>
+                                </div>
+                            </fieldset>
+                            <div class="form-field full-field">
+                                <label for="project">Project description *</label>
+                                <textarea id="project" name="message" placeholder="Tell us about your property, city, equipment or issue." required></textarea>
+                            </div>
+                            <div class="full-field">
+                                <div class="captcha-placeholder">reCAPTCHA security check — pending configuration.</div>
+                                <div class="captcha-widget"></div>
+                            </div>
+                            <div hidden><label>Leave blank <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+                            <button class="button full-field" type="submit">Request My Free Estimate</button>
+                            <p class="form-status full-field" role="status" aria-live="polite"></p>
+                            <p class="form-note full-field">By submitting, you agree that BYRNE Heating & Air may contact you about this service request.</p>
+                        </div>
+                    </form>
+                    <noscript><p>Please enable JavaScript or call <a href="tel:+19728009993">(972) 800-9993</a> to request service.</p></noscript>
+                </aside>
         </section>
         <!-- BLOG PREVIEW -->
         <section class="section" id="blog-preview">
